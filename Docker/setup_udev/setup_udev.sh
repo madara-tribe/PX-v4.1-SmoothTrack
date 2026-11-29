@@ -1,14 +1,11 @@
 sudo apt install udev
-whoami
-# hagi
-# OWNER="h***"
-sudo usermod -aG dialout hagi
+sudo usermod -aG dialout "$USER"
 
 ### USB CAMERA
 udevadm info --name=/dev/video2 --attribute-walk
 
 # when to set up
-sudo usermod -aG dialout hagi
+sudo usermod -aG dialout "$USER"
 sudo cp 99-brio100.rules /etc/udev/rules.d/
 sudo cp brio100-setup@.service /etc/systemd/system/
 sudo udevadm control --reload-rules
