@@ -1,5 +1,5 @@
 [project]
-name = "your-project"
+name = "px-v4-1-smoothtrack"
 version = "0.1.0"
 description = ""
 readme = "README.md"
@@ -17,7 +17,7 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
-ignore = []
+ignore = ["E501"]  # archived code: long lines are left as they were
 
 [tool.ruff.format]
 quote-style = "double"

@@ -1,0 +1,23 @@
+# Model files (export them yourself; see README)
+*.onnx
+*.engine
+*.pt
+*.pth
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# ROS 2 build output
+build/
+install/
+log/
+
+# Saved frames
+SmoothTrack/px2/data/*
+!SmoothTrack/px2/data/.gitkeep
+
+# macOS
+.DS_Store
