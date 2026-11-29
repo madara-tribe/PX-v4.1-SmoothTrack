@@ -90,7 +90,6 @@ def main():
 
     font = cv2.FONT_HERSHEY_SIMPLEX
 
-    last = time.perf_counter()
     while True:
         ok, frame = cap.read()
         now = time.perf_counter()

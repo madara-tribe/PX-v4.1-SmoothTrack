@@ -2,13 +2,12 @@
 import time
 
 import rclpy
+from custom_msgs.msg import AbsResult
 from rclpy.executors import MultiThreadedExecutor
 from rclpy.node import Node
 from rclpy.qos import DurabilityPolicy, HistoryPolicy, QoSProfile, ReliabilityPolicy
 from std_msgs.msg import Bool
 from telemetrix import telemetrix
-
-from custom_msgs.msg import AbsResult
 
 SERVO_PIN = 9
 ARK_TIME = 0.05
