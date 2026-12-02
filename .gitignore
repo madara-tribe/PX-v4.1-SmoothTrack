@@ -3,7 +3,7 @@
 *.engine
 *.pt
 *.pth
-
+px2/data/frame_*
 # Python / tooling
 __pycache__/
 *.pyc
